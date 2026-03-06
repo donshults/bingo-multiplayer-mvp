@@ -1,0 +1,17 @@
+{
+  "name": "bingo-multiplayer-mvp",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer bingo game",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "cd server && npm run dev",
+    "setup": "cd server && npm install",
+    "init-db": "cd server && node db/init.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "author": "Commander Data",
+  "license": "MIT"
+}

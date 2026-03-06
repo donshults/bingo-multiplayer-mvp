@@ -1,0 +1,14 @@
+node_modules/
+*.sqlite
+*.db
+.env
+.DS_Store
+.env.local
+*.log
+npm-debug.log*
+server/db/*.db
+server/db/*.db-journal
+dist/
+build/
+.vscode/
+.idea/
